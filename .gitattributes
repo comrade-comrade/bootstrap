@@ -1,0 +1,3 @@
+# Store and serve every file byte-for-byte: the installers are signed, and
+# any line-ending conversion would break their signatures.
+* -text
